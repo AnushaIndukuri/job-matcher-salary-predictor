@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+Data/*.csv
+Models/*.pkl
+Outputs/*.png
+Outputs/*.csv
+
+*.log
